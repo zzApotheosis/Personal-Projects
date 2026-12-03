@@ -39,6 +39,15 @@ def --wrapped lsd [...args] {
      ^lsd -lah
 }
 
+# Custom wrapper over sbcl if rlwrap is installed
+def --wrapped sbcl [...args] {
+    if not (which rlwrap | is-empty) {
+        ^rlwrap sbcl ...$args
+    } else {
+        ^sbcl ...$args
+    }
+}
+
 # Source aliases
 source ($nu.cache-dir | path join 'custom-aliases.nu')
 
