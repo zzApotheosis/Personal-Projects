@@ -1,8 +1,8 @@
 *
 
 !/.gitignore
-!/eshell
-!/init.el
+!/eshell/
+!/eshell/**
 !/init.d/
 !/init.d/**
 !/notes.org
