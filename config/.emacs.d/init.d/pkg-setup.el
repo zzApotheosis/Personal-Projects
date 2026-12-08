@@ -31,18 +31,18 @@
 (let (
       (pkg-setup-dir (concat user-emacs-directory "/init.d/pkg-setup.d/"))
       (user-pkgs-dir (concat user-emacs-directory "/pkgs/"))
-      (setup-files '("setup-company.el"
-		     "setup-dash.el"
+      (setup-files '(;;"setup-company.el"
+		     ;;"setup-dash.el"
                      "setup-eglot.el"
 		     "setup-evil.el"
-		     "setup-goto-chg.el"
+		     ;;"setup-goto-chg.el"
 		     "setup-magit.el"
-		     "setup-multishell.el"
+		     ;;"setup-multishell.el"
 		     "setup-org.el"
 		     "setup-rust-mode.el"
-		     "setup-vertico.el"
-		     "setup-yasnippet.el"
-		     "setup-erc.el"
+		     ;;"setup-vertico.el"
+		     ;;"setup-yasnippet.el"
+		     ;;"setup-erc.el"
 		     "setup-eshell.el"
 		     "setup-go-mode.el"
 		     "setup-d-mode.el"
@@ -58,18 +58,18 @@
     )
 
   ;; Non GNU ELPA packages (generally these are on MELPA but I'd prefer to manage them myself. See emacs-setup.pl)
-  (when (or
-	 (string-equal system-type "gnu")
-	 (string-equal system-type "gnu/linux")
-	 (string-equal system-type "darwin")
-	 )
-    ;; lmao Windows you suuuuuucccccckkkkkk
-    (load-file (concat pkg-setup-dir "/setup-vterm.el"))
-    )
+  ;;(when (or
+  ;;       (string-equal system-type "gnu")
+  ;;       (string-equal system-type "gnu/linux")
+  ;;       (string-equal system-type "darwin")
+  ;;       )
+  ;;  ;; lmao Windows you suuuuuucccccckkkkkk
+  ;;  (load-file (concat pkg-setup-dir "/setup-vterm.el"))
+  ;;  )
   (load-file (concat pkg-setup-dir "/setup-cmake-mode.el"))
-  (load-file (concat pkg-setup-dir "/setup-neotree.el"))
+  ;;(load-file (concat pkg-setup-dir "/setup-neotree.el"))
   (load-file (concat pkg-setup-dir "/setup-protobuf.el"))
-  (load-file (concat pkg-setup-dir "/setup-eldoc-box.el"))
+  ;; (load-file (concat pkg-setup-dir "/setup-eldoc-box.el"))
   (load-file (concat pkg-setup-dir "/setup-nim-mode.el"))
   (load-file (concat pkg-setup-dir "/setup-fish-mode.el"))
   (load-file (concat pkg-setup-dir "/setup-nushell-mode.el"))

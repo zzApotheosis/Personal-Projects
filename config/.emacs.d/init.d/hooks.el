@@ -13,10 +13,10 @@
             ;; Put stuff here
             (when pkg-installed-eglot-p
               (eglot-ensure))
-            (when pkg-installed-yasnippet-p
-              (yas-minor-mode t))
-            (when pkg-installed-eldoc-box-p
-              (eldoc-box-hover-at-point-mode t))
+            ;;(when pkg-installed-yasnippet-p
+            ;;  (yas-minor-mode t))
+            ;;(when pkg-installed-eldoc-box-p
+            ;;  (eldoc-box-hover-at-point-mode t))
             ))
 
 ;; Define hook for rust-mode
@@ -56,9 +56,9 @@
             (hs-minor-mode t)
             (display-line-numbers-mode t)
             (column-number-mode t)
-            (when pkg-installed-company-p
-              (company-mode t)
-              )
+            ;;(when pkg-installed-company-p
+            ;;  (company-mode t)
+            ;;  )
             (when (display-graphic-p)
               (hl-line-mode nil)
               )
@@ -73,8 +73,8 @@
 ;; Define hook for Man-mode
 (add-hook 'Man-mode-hook
           (lambda ()
-    (setq Man-notify-method 'pushy)
-         ))
+            (setq Man-notify-method 'pushy)
+            ))
 
 (when pkg-installed-fakepkg-p
   (message "LIGMA"))
