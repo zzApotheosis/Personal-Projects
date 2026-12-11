@@ -27,7 +27,7 @@ umask rwx------
 # }
 
 # carapace-bin
-# source ($nu.cache-dir | path join 'carapace.nu')
+source ($nu.cache-dir | path join 'carapace.nu')
 
 # Interface to the system-wide lsd command
 def --wrapped lsd [...args] {
