@@ -3,14 +3,10 @@
 #
 
 # Environment setup goes here
-if ! [[ "$PATH" =~ "$HOME/.local/bin" ]]; then
-    PATH="$HOME/.local/bin:$PATH"
-fi
-if ! [[ "$PATH" =~ "$HOME/.cargo/bin:" ]]; then
-    PATH="$HOME/.cargo/bin:$PATH"
-fi
+PATH="$HOME/.local/bin:$PATH"
+PATH="$HOME/.cargo/bin:$PATH"
 export PATH
 
-
+# Source user-specific bashrc
 [[ -f ~/.bashrc ]] && . ~/.bashrc
 
